@@ -1,16 +1,42 @@
-## Hi there 👋
+<div align="center">
+   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&pause=1600&color=2400DE&center=true&vCenter=true&width=435&lines=Front+End+Developer;JavaScript+%7C+React" />
+</div>
 
-<!--
-**ali-akhavn-dev/ali-akhavn-dev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h1 align="center">👋 Hi, I'm Ali Ahmadi</h1>
 
-Here are some ideas to get you started:
+<h3>Front-End Developer</h3>
+<p>I'm a Junior Front-End Developer focused on learning and building modern and responsive web applications.</p>
+<br />
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📌 About Me
+- 🌱 Currently learning and developing my **React skills**.
+- 💻 Interested in building clean and **responsive** user interfaces.
+- 📚 Always trying to develop **clean and readable** codes in Development.
+<br />
+
+## 🚀 What I Work With
+- **HTML5** for semantic web structure
+- **CSS3** for modern and responsive styling
+- **JavaScript** (ES6+) for interactive web experiences
+- **React.js** for building dynamic user interfaces
+<br />
+
+|💻 Focus | 🎯 Goal |
+|---------|----------|
+| React Development | Join a professional dev team |
+<br />
+
+<h2 align="center">⚡ Tech Stack</h2>
+
+<h3>💻 Skills</h3>
+<div>
+  <img src="https://skillicons.dev/icons?i=html,css,js,react,redux,tailwind,graphql" />
+</div>
+<br />
+
+<h3>🛠 Tools</h3>
+<div>
+  <img src="https://skillicons.dev/icons?i=vscode,git,figma" />
+</div>
+<br />
+
